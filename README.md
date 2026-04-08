@@ -6,11 +6,11 @@ This project transforms a static wall-calendar design into a **modern, responsiv
 
 ---
 
-###Installation 
--git clone https://github.com/your-username/wall-calendar-planner.git
--cd wall-calendar-planner
--npm install
--npm run dev
+### Installation 
+- git clone https://github.com/Tambi19/wall-calendar-planner.git
+- cd wall-calendar-planner
+- npm install
+- npm run dev
 
 ## ✨ Features
 
