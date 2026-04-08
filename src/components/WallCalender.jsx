@@ -203,11 +203,11 @@ export default function WallCalendar() {
 
   return (
     <div
-  className={`min-h-screen p-4 md:p-8 transition-all duration-700 ${
+  className={`h-screen overflow-hidden p-2 md:p-8 transition-all duration-700 ${
     monthThemes[currentMonth.getMonth()]
   }`}
 >
-      <div className="max-w-6xl mx-auto bg-white/90 backdrop-blur-md rounded-3xl shadow-[0_20px_60px_rgba(0,0,0,0.15)] overflow-hidden grid md:grid-cols-2 items-start transition-all duration-700">
+      <div className="max-w-6xl h-[95vh] mx-auto bg-white/90 backdrop-blur-md rounded-3xl shadow-[0_20px_60px_rgba(0,0,0,0.15)] overflow-hidden grid md:grid-cols-2 transition-all duration-700">
         <Hero
   month={format(currentMonth, "MMMM yyyy")}
   currentMonth={currentMonth}
@@ -235,7 +235,7 @@ export default function WallCalendar() {
             duration: 0.8,
             ease: "easeInOut",
           }}
-          className="p-6 md:p-8 self-start"
+          className="p-4 md:p-8 h-full flex flex-col overflow-hidden"
         >
           {/* Month navigation */}
           <div className="flex justify-between items-center mb-6">
@@ -263,6 +263,7 @@ export default function WallCalendar() {
               Next →
             </button>
           </div>
+          <div className="flex-1 overflow-y-auto">
 
           <CalendarGrid
             days={days}
@@ -278,6 +279,7 @@ export default function WallCalendar() {
           />
 
           <NotesPanel notes={notes} setNotes={setNotes} />
+          </div>
         </motion.div>
       </div>
     </div>

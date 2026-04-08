@@ -71,14 +71,14 @@ export default function CalendarGrid({
   return (
     <div>
       {/* Week Names */}
-      <div className="grid grid-cols-7 gap-2 mb-3 text-center text-sm font-semibold text-gray-500">
+      <div className="grid grid-cols-7 gap-1 md:gap-2 mb-2 md:mb-3 text-center text-[11px] md:text-sm font-semibold text-gray-500">
         {["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((day) => (
           <div key={day}>{day}</div>
         ))}
       </div>
 
       {/* Calendar Dates */}
-      <div className="grid grid-cols-7 gap-2">
+      <div className="grid grid-cols-7 gap-1 md:gap-2">
         {days.map((day) => {
           const isStart = startDate && isSameDay(day, startDate);
           const isEnd = endDate && isSameDay(day, endDate);
@@ -94,7 +94,7 @@ export default function CalendarGrid({
               onClick={() => onDateClick(day)}
               onDoubleClick={() => addImportantDate(day)}
               onMouseEnter={() => onHover(day)}
-              className={`relative aspect-square rounded-xl transition-all duration-300 ${
+              className={`relative aspect-square rounded-lg md:rounded-xl text-sm md:text-base transition-all duration-300 ${
                 isStart || isEnd
                   ? "bg-blue-600 text-white scale-105 shadow-lg"
                   : inRange(day)
@@ -118,7 +118,7 @@ export default function CalendarGrid({
       e.stopPropagation();
       setSelectedFestival(holiday);
     }}
-    className="absolute bottom-1 left-1 text-sm cursor-pointer hover:scale-110 transition-transform"
+    className="absolute bottom-0.5 left-0.5 text-[10px] md:text-sm cursor-pointer hover:scale-110 transition-transform"
   >
     {getFestivalIcon(holiday.localName)}
   </span>

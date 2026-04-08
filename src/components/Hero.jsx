@@ -15,7 +15,7 @@ export default function Hero({ month, currentMonth, image }) {
   ];
 
   return (
-    <div className="relative h-full min-h-[500px] md:min-h-full overflow-hidden flex">
+   <div className="relative h-[220px] md:h-full w-full overflow-hidden">
       {/* Background Image */}
       <img
         src={image}
@@ -28,11 +28,11 @@ export default function Hero({ month, currentMonth, image }) {
 
       {/* Bottom Text Overlay */}
       <div className="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6 md:right-6 text-white">
-        <h2 className="text-3xl md:text-5xl font-bold drop-shadow-lg">
+        <h2 className="text-2xl md:text-5xl font-bold drop-shadow-lg">
           {month}
         </h2>
 
-        <p className="mt-3 text-xs md:text-sm lg:text-base max-w-xl leading-relaxed opacity-95 drop-shadow-md line-clamp-4">
+        <p className="mt-2 text-[11px] md:text-sm lg:text-base max-w-xl leading-relaxed opacity-95 drop-shadow-md line-clamp-4">
           {monthlyQuotes[currentMonth.getMonth()]}
         </p>
       </div>
